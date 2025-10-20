@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/techh2-rs/static/css/main.ae4b13d2.css",
+    "main.js": "/techh2-rs/static/js/main.df7fe918.js",
+    "static/js/453.117b0875.chunk.js": "/techh2-rs/static/js/453.117b0875.chunk.js",
+    "index.html": "/techh2-rs/index.html",
+    "main.ae4b13d2.css.map": "/techh2-rs/static/css/main.ae4b13d2.css.map",
+    "main.df7fe918.js.map": "/techh2-rs/static/js/main.df7fe918.js.map",
+    "453.117b0875.chunk.js.map": "/techh2-rs/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ae4b13d2.css",
+    "static/js/main.df7fe918.js"
+  ]
+}
